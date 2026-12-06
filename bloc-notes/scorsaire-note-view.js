@@ -1,1 +1,1 @@
-import{ca as e,ea as o}from"./chunks/chunk-EAFYOHT2.js";import"./chunks/chunk-U2DWKG2E.js";import"./chunks/chunk-2RD4AK6A.js";import"./chunks/chunk-5LBBXDHJ.js";e(new URL("./sounds/",import.meta.url));o();
+import{ca as e,ea as o}from"./chunks/chunk-MQRF4HOE.js";import"./chunks/chunk-U2DWKG2E.js";import"./chunks/chunk-FC6Z7PW2.js";import"./chunks/chunk-5LBBXDHJ.js";e(new URL("./sounds/",import.meta.url));o();
